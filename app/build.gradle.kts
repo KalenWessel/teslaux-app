@@ -2,8 +2,8 @@ plugins {
     id("com.android.application")
 }
 
-val appVersionCode = providers.gradleProperty("appVersionCode").orElse("1000002")
-val appVersionName = providers.gradleProperty("appVersionName").orElse("1.0.2")
+val appVersionCode = providers.gradleProperty("appVersionCode").orElse("1000005")
+val appVersionName = providers.gradleProperty("appVersionName").orElse("1.0.5")
 val releaseKeystorePath = providers.environmentVariable("ANDROID_KEYSTORE_PATH").orNull
 val releaseKeystorePassword =
     providers.environmentVariable("ANDROID_KEYSTORE_PASSWORD").orNull
